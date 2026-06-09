@@ -212,6 +212,7 @@ export default function FrameScrubber() {
           height: "100%",
           opacity: ready ? 1 : 0,
           transition: "opacity 0.6s ease",
+          filter: "brightness(1.5) contrast(1.1)",
         }}
       />
 
