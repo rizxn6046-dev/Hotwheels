@@ -14,8 +14,13 @@ const DESKTOP_VIDEOS = [
   "/hero-video-3.mp4",
 ];
 
-// Mobile: portrait video that fits the screen perfectly
-const MOBILE_VIDEOS = ["/hero-car-mobile.mp4"];
+// Mobile: portrait video that fits the screen perfectly, then the other videos
+const MOBILE_VIDEOS = [
+  "/hero-car-mobile.mp4",
+  "/hero-video-1.mp4",
+  "/hero-video-2.mp4",
+  "/hero-video-3.mp4",
+];
 
 export default function Hero() {
   const [mounted, setMounted] = useState(false);
